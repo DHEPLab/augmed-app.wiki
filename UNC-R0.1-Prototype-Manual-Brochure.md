@@ -187,11 +187,5 @@ It doesn’t support embedded config, only key value pairs are allowed.
 * Key is a description of the measurement
 * Value is the collection of its concept ids
 
-### Remove a section
+## Remove a section
 If you remove a section from this configuration then the section will disappear accordingly.
-
-
-
-
-
-
